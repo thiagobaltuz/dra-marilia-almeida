@@ -89,11 +89,14 @@ function App() {
         <Hero onAgendar={navigateToAgendamento} />
         <AboutSection />
         <div id="sobre"></div>
+        
+        {/* Seção Especialidades movida para cá, entre Sobre e Stories */}
+        <SpecialtiesGrid />
+        
         <InstagramStories />
         <MediaSection />
         <div id="atendimento"></div>
         <AtendimentoSection onAgendar={navigateToAtendimento} />
-        <SpecialtiesGrid />
         <YouTubeSection />
         
         <section className="py-32 bg-[#e0d5c7]/20">
